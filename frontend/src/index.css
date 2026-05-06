@@ -1,0 +1,39 @@
+:root {
+  --bg: #f5f7fb;
+  --surface: #ffffff;
+  --soft: #f1f5f9;
+  --line: #d9e1ea;
+  --ink: #172033;
+  --muted: #627086;
+  --primary: #0f766e;
+  --focus: #2563eb;
+  --focus-ring: rgba(37, 99, 235, 0.16);
+  --success: #15803d;
+  --danger: #b91c1c;
+  --sans: Inter, ui-sans-serif, system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+  --mono: "Cascadia Mono", "Segoe UI Mono", Consolas, monospace;
+  color: var(--ink);
+  background: var(--bg);
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.45;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--bg);
+}
+
+#root {
+  min-height: 100vh;
+}
