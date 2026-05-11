@@ -101,7 +101,8 @@ def load_fastapi_openapi() -> dict[str, Any]:
 
 
 def main() -> None:
-    AZURE_SUBSCRIPTION_ID="c4123239-df6b-4f11-b1e2-bac992d44e7a"
+
+    AZURE_SUBSCRIPTION_ID=" "
     AZURE_RESOURCE_GROUP="Lam_Power_box_Dev"
     APIM_SERVICE_NAME="Apim-pb-epg"
     FASTAPI_BACKEND_URL="https://election-dingbat-festive.ngrok-free.dev"
